@@ -5,23 +5,23 @@ const ARTICLES = [
   // current articles.js on GitHub (above "Trademark Classes Explained"), then re-run build.js.
   {
     category: "Filing Updates",
-    date: "January 2027",
-    publish: "2027-01-12",
+    date: "December 2026",
+    publish: "2026-12-29",
     title: "Patent Fee Concessions for Startups and Small Entities in India - Who Qualifies and How to Claim",
     intro: "Official patent fees in India are much lower for startups, small entities, individuals and educational institutions. The saving is real, but only if the status is claimed correctly on every filing.",
     points: [
-      { label: "Who qualifies", text: "The lower fee scale applies to natural persons, startups, small entities and educational institutions. An Indian startup qualifies once it is recognised under the Startup India initiative. A small entity is an enterprise within the medium-enterprise limits of India's MSME law. Foreign companies can qualify too, by declaring that they meet the equivalent criteria and keeping the evidence." },
+      { label: "Who qualifies", text: "The lower fee scale applies to natural persons, startups, small entities and educational institutions. An Indian startup qualifies once it is recognised under the Startup India initiative. A small entity is an enterprise within the medium-enterprise limits of India's MSME law. Foreign applicants can qualify too, if they meet the equivalent criteria and file supporting evidence." },
       { label: "How much you save", text: "For the core steps, the concessional fee is one-fifth of the standard fee. E-filing a patent application costs ₹1,600 instead of ₹8,000, and a request for examination ₹4,000 instead of ₹20,000." },
       { label: "Form 28 goes with every fee-bearing document", text: "A startup, small entity or educational institution files Form 28 with each document that carries a fee, not only with the application. Keep the proof ready: the startup recognition certificate, or the MSME registration for a small entity." },
-      { label: "A transfer can trigger a top-up", text: "If the application moves to an owner outside these categories, for example after an acquisition, the new applicant pays the difference between the two fee scales with the transfer request. A startup that simply outgrows its recognition period or turnover limit does not owe the difference." },
-      { label: "Two more startup benefits", text: "Recognised startups can request expedited examination. Under the government's SIPP scheme, the professional fees of an empanelled facilitator are borne by the government, so the startup pays only the official fees." }
+      { label: "A transfer can trigger a top-up", text: "If the application moves to an owner outside these categories, for example after an acquisition, the new applicant pays the difference between the two fee scales with the transfer request. A startup or small entity that simply outgrows its recognition period or turnover limit does not owe the difference." },
+      { label: "Faster examination, and the SIPP scheme", text: "Recognised startups can request expedited examination on Form 18A, for ₹8,000 instead of the standard ₹60,000. Under the government's SIPP scheme, the professional fees of empanelled facilitators have been paid by the government. Its last notified term ran to 31 March 2026. Startup India's current scheme guide still lists it, but a formal extension has not yet been notified, so confirm its status before relying on it." }
     ],
     closing: "We confirm your fee category before the first filing, so you don't overpay or face a correction later."
   },
   {
     category: "Patent Strategy",
-    date: "January 2027",
-    publish: "2027-01-05",
+    date: "December 2026",
+    publish: "2026-12-24",
     title: "AI Helped You Invent It - Who Is the Inventor?",
     intro: "Engineers now brainstorm, code and test with AI tools. When the result is worth patenting, the first question on the form is who invented it. In India, and now in the US, the answer is the same: a person.",
     points: [
@@ -36,7 +36,7 @@ const ARTICLES = [
   {
     category: "Filing Updates",
     date: "December 2026",
-    publish: "2026-12-29",
+    publish: "2026-12-22",
     title: "Request for Examination in India - The 31-Month Deadline",
     intro: "Filing a patent application in India does not start examination. Nothing is examined until someone asks for it, and the window to ask is now much shorter than it used to be.",
     points: [
@@ -51,7 +51,7 @@ const ARTICLES = [
   {
     category: "Patent Strategy",
     date: "December 2026",
-    publish: "2026-12-22",
+    publish: "2026-12-18",
     title: "Software Patents in India - What the Courts' Recent Decisions Show",
     intro: "Section 3(k) of the Patents Act excludes computer programmes 'per se'. In 2024 the Delhi and Madras High Courts decided a run of appeals on that phrase. Read together, they show what wins and what loses.",
     points: [
