@@ -187,6 +187,9 @@
         .footer { background: var(--charcoal); padding: 36px 40px; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); }
         .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 600; color: rgba(255,255,255,0.55); margin-bottom: 6px; }
         .footer-tagline { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 0.98rem; color: rgba(255,255,255,0.28); margin-bottom: 18px; }
+        .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin-bottom: 14px; }
+        .footer-links a { font-size: 0.76rem; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.2s; }
+        .footer-links a:hover { color: var(--teal); }
         .copyright { font-size: 0.72rem; color: rgba(255,255,255,0.18); letter-spacing: 0.05em; }
 
         /* RESPONSIVE */
@@ -409,6 +412,7 @@
     <footer class="footer">
         <div class="footer-logo">Patvizry Services</div>
         <p class="footer-tagline">Patent and trademark consulting for those who create.</p>
+        <nav class="footer-links"><a href="/terms-of-service">Terms of Service</a><a href="/pricing-and-payment">Pricing and Payment</a><a href="/return-refund-and-cancellation-policy">Return, Refund and Cancellation</a><a href="/service-delivery-policy">Service Delivery</a><a href="/privacy-policy">Privacy Policy</a></nav>
         <p class="copyright">2026 Patvizry Services. All rights reserved.</p>
     </footer>
 
